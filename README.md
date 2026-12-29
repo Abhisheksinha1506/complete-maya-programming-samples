@@ -1,7 +1,28 @@
 # Complete Maya Programming - Sample Files Archive
 
-
 ![MAYA Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (Wolfram Language/C++)"]
+        UI["SelectRingContext2.cpp, SelectVolumeContext1.cpp"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["SelectRingToolCmd2, Molecule3Cmd, SelectRingContext1"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Local Runtime"]
+        Audit["[AUDIT] No automated test suite detected"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
 
 ## Overview
 This repository contains the complete sample code and project files for **"Complete Maya Programming"** Volumes 1 and 2, the definitive technical references for Autodesk Maya API programming. These books and their accompanying source code represent the authoritative guide to extending Maya through C++ plugins, MEL scripting, and Python integration.
