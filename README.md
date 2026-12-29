@@ -1,5 +1,8 @@
 # Complete Maya Programming - Sample Files Archive
 
+
+![MAYA Architecture](docs/architecture.svg)
+
 ## Overview
 This repository contains the complete sample code and project files for **"Complete Maya Programming"** Volumes 1 and 2, the definitive technical references for Autodesk Maya API programming. These books and their accompanying source code represent the authoritative guide to extending Maya through C++ plugins, MEL scripting, and Python integration.
 
