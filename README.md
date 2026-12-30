@@ -1,6 +1,6 @@
 # Complete Maya Programming - Sample Files Archive
 
-![MAYA Architecture](docs/architecture.svg)
+![complete-maya-programming-samples Architecture](docs/architecture.svg)
 
 <details>
 <summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
